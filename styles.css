@@ -1,0 +1,51 @@
+body {
+    font-family: 'Press Start 2P', cursive;
+    background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #00ffea;
+}
+
+/* Estilo de cada juego */
+p {
+    font-size: 14px;
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 2px solid #00ffea;
+}
+
+/* Imágenes */
+p img {
+    width: 200px;      /* tamaño uniforme */
+    border-radius: 8px;
+    image-rendering: pixelated; /* efecto retro */
+}
+
+/* Efecto al pasar el mouse */
+p:hover {
+    background: #242424;
+    transform: scale(1.03);
+    transition: 0.2s;
+    border-color: #ff0099;
+}
+
+/* Centrar todo el contenido */
+body {
+    max-width: 900px;
+    margin: auto;
+}
